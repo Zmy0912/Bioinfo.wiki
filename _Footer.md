@@ -20,6 +20,6 @@
 
 ---
 
-© 2026 Bioinformatics Tools Project. All rights reserved.
+© 2026 Zmy0912. All rights reserved.
 
 </div>
